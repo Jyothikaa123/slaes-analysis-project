@@ -1,0 +1,15 @@
+sale_id,customer_id,product_id,amount,sale_date,name,city,product_name,category
+1001,1,101,55000.0,2025-01-10,Rahul,Mumbai,Laptop,Electronics
+1002,2,102,30000.0,2025-01-15,Anjali,Delhi,Phone,Electronics
+1003,1,105,7000.0,2025-02-01,Rahul,Mumbai,Watch,Accessories
+1004,3,103,12000.0,2025-02-10,Kiran,Hyderabad,Chair,Furniture
+1005,4,104,15000.0,2025-03-05,Sneha,Bangalore,Table,Furniture
+1006,5,101,60000.0,2025-03-12,Arjun,Chennai,Laptop,Electronics
+1007,2,105,8000.0,2025-04-01,Anjali,Delhi,Watch,Accessories
+1008,3,102,28000.0,2025-04-15,Kiran,Hyderabad,Phone,Electronics
+1009,4,101,57000.0,2025-05-10,Sneha,Bangalore,Laptop,Electronics
+1010,5,103,14000.0,2025-05-20,Arjun,Chennai,Chair,Furniture
+1011,1,101,55000.0,2025-01-10,Rahul,Mumbai,Laptop,Electronics
+1012,2,102,0.0,2025-06-01,Anjali,Delhi,Phone,Electronics
+1013,3,103,12000.0,,Kiran,Hyderabad,Chair,Furniture
+1014,1,105,7000.0,2025-02-01,Rahul,Mumbai,Watch,Accessories

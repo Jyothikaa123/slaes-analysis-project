@@ -1,0 +1,8 @@
+product_id,product_name,category
+101,Laptop,Electronics
+102,Phone,Electronics
+103,Chair,Furniture
+104,Table,Furniture
+105,Watch,Accessories
+106,NULL,Electronics
+107,Laptop,NULL
